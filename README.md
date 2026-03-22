@@ -97,12 +97,6 @@ drwxr-xr-x  skills/
 
 <div align="center">
 
-### `🩸 GitHub Stats`
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=DraK-dar&show_icons=true&theme=blood_dark&hide_border=true&bg_color=0D0010&title_color=8B0000&icon_color=CC0000&text_color=C9B8FF" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DraK-dar&layout=compact&theme=blood_dark&hide_border=true&bg_color=0D0010&title_color=8B0000&text_color=C9B8FF" />
-
-</div>
 
 ---
 
@@ -132,8 +126,6 @@ response= when the moon is high 🌑
 addr    = duramigame@gmail.com
 status  = active
 
-# [discord]
-# tag  = YourTag#0000
 ```
 
 ---
