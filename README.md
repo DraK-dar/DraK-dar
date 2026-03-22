@@ -14,7 +14,7 @@
 ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝     ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=500&color=8B0000&center=true&vCenter=true&width=600&lines=%F0%9F%A6%87+The+night+is+mine...+and+so+is+the+terminal.;%5B+arch+%7C+vampire+%7C+developer+%5D;chmod+%2Bx+%2Fblood%2Fcode.sh+%26%26+./execute" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=800&color=8B0000&center=true&vCenter=true&width=700&lines=I+never+go+back+on+my+code.+That+is+my+nindo%2C+my+ninja+way.;Hard+work+is+meaningless+to+those+without+passion+%E2%80%94+I+have+both.;In+the+darkness+of+the+terminal%2C+I+found+my+true+power.;Those+who+abandon+their+bugs+are+worse+than+trash.;I+will+become+the+greatest+developer+%E2%80%94+believe+it." alt="Typing SVG" />
 
 </div>
 
@@ -24,14 +24,14 @@
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║                  🩸  SYSTEM  IDENTITY  🩸                   ║
+║                    SYSTEM  IDENTITY                          ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
 </div>
 
 ```bash
-[uxo-sh@arch ~]$ cat /etc/identity.conf
+[DraK-dar@fedora ~]$ cat /etc/identity.conf
 ```
 
 ```
@@ -47,7 +47,7 @@ Mood    : 󰚌  dark mode — always
 ---
 
 ```bash
-[uxo-sh@arch ~]$ ls -la skills/
+[DraK-dar@fedora ~]$ ls -la skills/
 ```
 
 ```
@@ -65,11 +65,6 @@ drwxr-xr-x  skills/
 │   ├── -rw-r--r--  git.conf
 │   └── -rw-r--r--  terminal_wizardry.sh
 │
-├── 🕸️  Security & Hacking
-│   ├── -rwx------  recon.sh
-│   ├── -rwx------  ctf_tools.bin
-│   └── -rwx------  dark_arts.txt  [REDACTED]
-│
 └── 📡  Currently Learning
     ├── -rw-r--r--  networking.conf
     └── -rw-r--r--  low_level_sorcery.c
@@ -80,20 +75,20 @@ drwxr-xr-x  skills/
 <div align="center">
 
 ```bash
-[uxo-sh@arch ~]$ neofetch --style vampire
+[DraK-dar@fedora ~]$ neofetch --style vampire
 ```
 
 </div>
 
 ```
                    .                    ┌────────────────────────────────────┐
-                  /V\                   │  drak-dar@arch                     │
+                  /V\                   │  drak-dar@fedora                   │
                 // \\                   │  ───────────────────────────────── │
                |(   )|                  │  OS      : Fedora Linux            │
                 \ = /                   │  Host    : GitHub Universe         │
                /|   |\                  │  Shell   : bash 5.x                │
-              / |   | \                 │  Editor  : nvim (obviously)        │
-     🦇      /  |   |  \  🦇            │  Theme   : Dracula (forever)       │
+              / |   | \                 │                                    │
+     🦇      /  |   |  \  🦇            │  T                                │
             ────────────                │  Colors  : ██ ██ ██ ██ ██ ██ ██ ██│
                                         └────────────────────────────────────┘
 ```
@@ -112,7 +107,7 @@ drwxr-xr-x  skills/
 ---
 
 ```bash
-[uxo-sh@arch ~]$ cat contact.conf
+[DraK-dar@fedora ~]$ cat contact.conf
 ```
 
 ```ini
@@ -133,10 +128,10 @@ timezone= UTC+3
 open_to = collaboration, CTF, open-source
 response= when the moon is high 🌑
 
-# Add your email / discord below:
-# [email]
-# addr = your@email.com
-#
+[email]
+addr    = duramigame@gmail.com
+status  = active
+
 # [discord]
 # tag  = YourTag#0000
 ```
